@@ -31,8 +31,7 @@ redirect_from:
     </p>
     <p>
       Beyond my main research area, I am also interested in connections between
-      local algorithms and other domains, such as optimization and cryptography,
-      and in discrete and continuous algorithms for modelling real-world problems.
+      local algorithms and other domains, such as optimization and cryptography.
     </p>
   </section>
 
@@ -44,7 +43,13 @@ redirect_from:
 
     <ol class="homepage-news__list">
     <li>
-  <time datetime="2026-11">November 2026</time>
+  <time datetime="2027-01">January 2027</time>
+  <p>
+    My PhD defense will take place on January 5th.
+    A preliminary version of my thesis is available
+    <a href="/files/thesis.pdf" target="_blank" rel="noopener">here</a>.
+  </p>
+</li>
   <p>
     Our new preprint, <strong>Quantum Advantage in Local Certification of Graph Properties</strong>,
     is now available on arXiv.
@@ -61,6 +66,7 @@ redirect_from:
     <a href="https://arxiv.org/abs/2608.18684">Preprint</a>
   </p>
 </li>
+    <li>
   <time datetime="2026-08">August 2026</time>
   <p>
   I made a research visit to the University of Bergen, where I worked with Fedor Fomin and Petr Golovach.
