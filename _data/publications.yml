@@ -1,4 +1,12 @@
 peer_reviewed:
+  - title: "A Simple Construction of Locally Checkable Problems Filling the LOCAL Complexity Gaps in Graphs with Arbitrary Large Degrees"
+    authors: "Filippo Casagrande, Pierre Fraigniaud, and Mikaël Rabie"
+    venue: "International Conference on Principles of Distributed Systems (OPODIS)"
+    year: 2026
+    links:
+      - label: "Full version"
+        url: "https://arxiv.org/abs/2608.18684"
+
   - title: "Distributed Treewidth Computation and Courcelle's Theorem in the CONGEST Model"
     authors: "Jason Li, Pedro Montealegre, and Ioan Todican"
     venue: "ACM Symposium on Principles of Distributed Computing (PODC)"
@@ -42,6 +50,12 @@ peer_reviewed:
         url: "https://arxiv.org/pdf/2112.03206"
 
 preprints:
+  - title: "Quantum Advantage in Local Certification of Graph Properties"
+    authors: "Masayuki Miyamoto"
+    links:
+      - label: "Full version"
+        url: "https://arxiv.org/abs/2611.08076"
+
   - title: "Strong and Hiding Distributed Certification of Bipartiteness"
     authors: "Augusto Modanese, Pedro Montealegre, and Martín Ríos-Wilson"
     links:

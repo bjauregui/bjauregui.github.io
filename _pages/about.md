@@ -50,6 +50,8 @@ redirect_from:
     <a href="/files/thesis.pdf" target="_blank" rel="noopener">here</a>.
   </p>
 </li>
+<li>
+  <time datetime="2026-11">November 2026</time>
   <p>
     Our new preprint, <strong>Quantum Advantage in Local Certification of Graph Properties</strong>,
     is now available on arXiv.
